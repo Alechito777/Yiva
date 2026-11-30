@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="image.png" type="image/png">
+    <style>
+  /* Reset y base (corregido: * en lugar de -) */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #fbf8ef;
+    background-image: radial-gradient(#d9ebca 1px, transparent 1px);
+    background-size: 24px 24px;
+    color: #16381c;
+    min-height: 100vh;
+    padding: 32px 20px 56px;
+    line-height: 1.75;
+  }
+
+  /* Contenedor uniforme para todos los elementos directos del body */
+  body > * {
+    width: 100%;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Barra de navegación */
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 36px;
+    padding: 10px 16px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 999px;
+    border: 1px solid rgba(94, 168, 24, 0.28);
+    box-shadow: 0 8px 22px rgba(20, 69, 29, 0.08);
+  }
+
+  nav a {
+    text-decoration: none;
+    color: #14451d;
+    font-weight: 700;
+    font-size: 0.98rem;
+    padding: 10px 20px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+
+  nav a:hover,
+  nav a:focus-visible {
+    background-color: #5ea818;
+    color: #ffffff;
+    transform: translateY(-2px);
+  }
+
+  /* Título principal */
+  h1 {
+    font-size: clamp(2.1rem, 5vw, 3rem);
+    font-weight: 800;
+    color: #14451d;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin-bottom: 18px;
+  }
+
+  /* Subtítulos */
+  h2 {
+    font-size: clamp(1.5rem, 3.5vw, 2rem);
+    font-weight: 800;
+    color: #14451d;
+    line-height: 1.3;
+    margin-top: 36px;
+    margin-bottom: 16px;
+  }
+
+  /* Tarjetas de texto */
+  p {
+    font-size: 1.08rem;
+    color: #234428;
+    background-color: #ffffff;
+    padding: 24px 28px;
+    border-radius: 20px;
+    border: 1px solid rgba(20, 69, 29, 0.12);
+    border-top: 6px solid #65b31a;
+    box-shadow: 0 10px 28px rgba(20, 69, 29, 0.07);
+    margin-bottom: 16px;
+  }
+
+  /* Segundo párrafo con acento cálido inspirado en la pitahaya */
+  p:nth-of-type(2) {
+    border-top-color: #d93870;
+  }
+
+  /* Contenedor de la lista */
+  ul {
+    list-style: none;
+    margin-top: 28px;
+    margin-bottom: 28px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  /* Cada elemento de la lista */
+  ul li {
+    position: relative;
+    background-color: #ffffff;
+    color: #1e3f23;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    padding: 18px 22px 18px 54px;
+    border-radius: 16px;
+    border: 1px solid rgba(94, 168, 24, 0.25);
+    box-shadow: 0 6px 18px rgba(20, 69, 29, 0.06);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  /* Ícono circular verde personalizado */
+  ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 18px;
+    top: 22px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: #5ea818;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Efecto al pasar el mouse */
+  ul li:hover {
+    transform: translateX(6px);
+    border-color: #5ea818;
+    box-shadow: 0 10px 24px rgba(20, 69, 29, 0.12);
+  }
+</style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="creditos.html">Siguiente</a>
+
+    </nav>
+    <h1>¿Que somos?</h1>
+    <p>Somos una soda artesanal y natural. No usamos químicos ni endulzantes artificiales como los refrescos comerciales o light comunes; nuestra soda lleva fruta real de Yucatán (pitahaya, lima, naranja agria) y azúcar de caña, y si sacamos una versión ligera sería endulzada con estevia natural.</p>
+<h2>¿Por que llegamos aqui?</h2>
+<p>Llegamos aquí porque notamos que muchas marcas internacionales no reflejan nuestra verdadera identidad ni la cultura mexicana. Por eso nació Yivi: queremos ser la primera empresa mexicana de sodas tradicionales y naturales con presencia no solo en México, sino a nivel mundial. Nuestro propósito es dejar una huella positiva y sostenible, demostrando que se puede disfrutar de una bebida auténtica sin dañar el planeta.</p>
+<h2>¿Que nos hace diferentes?</h2>
+<ul>
+    <li>Somos 100% mexicanos, orgullosos de nuestras raíces y tradiciones.</li>
+    <li>Nos enfocamos en la calidad y autenticidad de nuestros productos, utilizando ingredientes naturales y procesos responsables con el medio ambiente.</li>
+    <li>Nos comprometemos con la ética empresarial, buscando ser un referente en integridad y valores, además de ofrecer una experiencia única a nuestros clientes.</li>
+    <li>Nos esforzamos por ser líderes en el mercado de bebidas artesanales, no solo en ventas y calidad, sino también en sostenibilidad y responsabilidad social.</li>  
+
+</ul>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* Reset y base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(180deg, #faf7eb 0%, #eef7e6 100%);
+  color: #16381c;
+  min-height: 100vh;
+  padding: 36px 20px 56px;
+  line-height: 1.65;
+}
+
+body > * {
+  width: 100%;
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 1. Barra de navegación superior (Inicio / Siguiente) */
+body > nav:first-of-type {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+  padding: 10px 16px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  border: 1px solid rgba(94, 168, 24, 0.28);
+  box-shadow: 0 8px 22px rgba(20, 69, 29, 0.08);
+}
+
+body > nav:first-of-type a {
+  text-decoration: none;
+  color: #14451d;
+  font-weight: 700;
+  font-size: 0.98rem;
+  padding: 10px 20px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+body > nav:first-of-type a:hover,
+body > nav:first-of-type a:focus-visible {
+  background-color: #5ea818;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Título principal */
+h1 {
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: 800;
+  color: #14451d;
+  text-align: center;
+  letter-spacing: -0.02em;
+  margin-bottom: 28px;
+}
+
+/* 2. Directorio del Equipo Empresarial (segundo nav) */
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+nav ul li {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid rgba(94, 168, 24, 0.25);
+  border-left: 6px solid #5ea818;
+  box-shadow: 0 6px 18px rgba(20, 69, 29, 0.06);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Enlace que ocupa toda la tarjeta */
+nav ul li a {
+  position: relative;
+  display: block;
+  text-decoration: none;
+  color: #16381c;
+  font-weight: 600;
+  font-size: 1.04rem;
+  padding: 18px 48px 18px 22px;
+}
+
+/* Flecha decorativa a la derecha para indicar que es clicable */
+nav ul li a::after {
+  content: "→";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #5ea818;
+  font-weight: 800;
+  font-size: 1.2rem;
+  transition: transform 0.2s ease;
+}
+
+/* Efecto hover en cada tarjeta del equipo */
+nav ul li:hover {
+  transform: translateX(6px);
+  border-color: #5ea818;
+  box-shadow: 0 10px 24px rgba(20, 69, 29, 0.12);
+}
+
+nav ul li:hover a {
+  color: #14451d;
+}
+
+nav ul li:hover a::after {
+  transform: translate(4px, -50%);
+}
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="final.html">Valores Eticos</a>
+        <a href="conclusion.html">Conclusion</a>
+            </nav>
+    <h1>Equipo Empresarial</h1>
+    <nav>
+    <ul>   
+        <li><a href="general.html">Gerente General: Gonzalez Flores Alexis</a></li>
+        <li><a href="humanos.html">Encargado de Recursos Humanos: Fonseca Bravo Jose Noe</a></li>
+        <li><a href="finanzas.html">Encargado de Finanzas: Carrion Rivera Neptali Gabriel</a></li>
+        <li><a href="marketing.html">Encargado de Marketing: Torres Cindy Elizabeth</a></li>    
+        <li><a href="produccion.html">Encargado de Producción: Flores Espinoza Hugo Angel</a></li>
+        <li><a href="ventas.html">Encargado de Ventas: Cima Ayala Dana Melissa</a></li>
+        <li><a href="administracion.html">Encargado de Administración: Gonzalez Andreu David</a></li>
+        <li><a href="bodega.html">Encargado de Bodega: Ramirez Rendon Alexis Ruben</a></li>
+    </ul>
+</nav>
+</body>
+</html>
